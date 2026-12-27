@@ -122,7 +122,7 @@ namespace Planeted
         case '*':
             return {TokenTypeEnum::Star, "*"};
         default:
-            throw std::runtime_error("unexpected character: " + c);
+            throw std::runtime_error(std::string("unexpected character: ") + c);
             break;
         }
     }
